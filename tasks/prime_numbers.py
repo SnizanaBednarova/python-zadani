@@ -1,0 +1,1 @@
+# Vypsat prvočísla od 1 do 200

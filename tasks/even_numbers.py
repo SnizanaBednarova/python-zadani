@@ -1,0 +1,1 @@
+# 1. Vypsat sudá čísla od 1 to 50
